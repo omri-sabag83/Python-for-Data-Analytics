@@ -4,7 +4,7 @@ Job-market analysis portfolio piece (Luke Barousse `data_jobs` dataset). Five
 sequential notebooks: `1_EDA_Intro.ipynb` is a standalone exploration sandbox;
 `2_Skill_Demand.ipynb` → `5_Optimal_Skills.ipynb` are driven by `config.py`.
 
-## config.py vs inline params
+## config.py vs. inline params
 
 `config.py` holds only parameters shared across multiple notebooks
 (`SELECTED_COUNTRY`, `BENCHMARK_COUNTRY`, `MIN_SKILL_COUNT`). Per-section

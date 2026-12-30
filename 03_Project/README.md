@@ -198,7 +198,7 @@ plt.show()
 
 - Sample sizes are healthier than a thin market but still modest at the senior end — `n` ranges from 8 (Senior Data Analyst) to 75 (Data Scientist), shown on the chart; the crimson diamonds mark the United States median for the same role as a reference point.
 
-- Against that US reference, the UK senior roles land within 2% of the US ($157K vs $155K, $148K vs $150K, $111K vs $110K). The mid-level roles sit **below** the US: Data Engineer $110K vs $125K (−12%), Data Scientist $105K vs $130K (−19%), Data Analyst $87.8K vs $90K (−3%).
+- Against that US reference, the UK senior roles land within 2% of the US ($157K vs. $155K, $148K vs. $150K, $111K vs. $110K). The mid-level roles sit **below** the US: Data Engineer $110K vs. $125K (−12%), Data Scientist $105K vs. $130K (−19%), Data Analyst $87.8K vs. $90K (−3%).
 
 ### Highest Paid & Most Demanded Skills for Data Analysts
 
